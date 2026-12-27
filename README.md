@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676666.svg)](https://doi.org/10.5281/zenodo.25676666)
 
-Kamiran Mamu · Independent Researcher · December 2026
+Kamiran Mamu · Independent Researcher · [ORCID 0009-0006-5501-5543](https://orcid.org/0009-0006-5501-5543) · December 2026
 
 ---
 
@@ -92,4 +92,4 @@ The paper and this text are released under [CC BY 4.0](https://creativecommons.o
 
 ## Contact
 
-Kamiran Mamu · [kam_ron_80@hotmail.com]
+Kamiran Mamu · [add email]
