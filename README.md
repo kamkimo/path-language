@@ -92,4 +92,4 @@ The paper and this text are released under [CC BY 4.0](https://creativecommons.o
 
 ## Contact
 
-Kamiran Mamu · [add email]
+Kamiran Mamu · [kam_ron_80@hotmail.com]
